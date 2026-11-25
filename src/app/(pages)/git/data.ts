@@ -10,5 +10,9 @@ export const mindsetDeveloper = [
   {
     title: "Đưa nhánh về một commit trước đó, sử dụng git reset --hard",
     content: ["git reset --hard <commit-hash>\nLưu ý: Nếu cần đồng bộ lại với remote sau khi đã push, có thể git pull."]
+  },
+  {
+    title: "Viết lại vị trí các commit để lịch sử trông thẳng và gọn hơn.",
+    content: ["git checkout feature -> git rebase main -> git checkout main -> git merge feature"]
   }
 ];

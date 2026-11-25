@@ -106,4 +106,10 @@ export const mindsetDeveloper = [
       "I would evaluate business impact, performance, complexity, maintenance cost, team capability, deadline, and scalability. Then I would clearly communicate the trade-offs before making the decision."
     ]
   },
+  {
+    title: "Khó khăn lớn nhất là gì? Em đã giải quyết thế nào?",
+    content: [
+      "Khó khăn lớn nhất của em là xử lý những bug liên quan đến luồng dữ liệu phức tạp trong hệ thống giao dịch. Dữ liệu có thể đi qua nhiều tầng, từ API, Redux store đến selector và nhiều component trước khi được hiển thị trên giao diện.Có những trường hợp API trả về dữ liệu đúng nhưng UI vẫn hiển thị sai hoặc không cập nhật như mong đợi. Khó khăn là phải xác định chính xác dữ liệu bị thay đổi ở đâu và nguyên nhân thực sự nằm ở API, logic xử lý state hay quá trình render của React.\n\n\Em thường debug trực tiếp trên source code để trace toàn bộ luồng dữ liệu, thay vì chỉ kiểm tra kết quả cuối cùng trên UI.Đầu tiên, em tái hiện lỗi và dùng Network tab để xác nhận dữ liệu API trả về. Sau đó, em đặt breakpoint tại các điểm quan trọng như API service, hàm transform dữ liệu, Redux reducer hoặc selector và component sử dụng state.Em lần theo dữ liệu qua từng bước, kiểm tra giá trị trước và sau khi xử lý để xác định chính xác vị trí dữ liệu bị sai hoặc bị ghi đè. Đồng thời, em dùng React DevTools để kiểm tra props, state và quá trình re-render của component liên quan.Sau khi tìm được nguyên nhân gốc, em sửa đúng tầng xử lý, kiểm thử lại luồng dữ liệu và các trường hợp liên quan để tránh regression.Cách làm này giúp em giải quyết vấn đề dựa trên bằng chứng, hiểu rõ nguyên nhân thay vì sửa triệu chứng, đồng thời giúp việc bảo trì source code về sau dễ dàng hơn."
+    ]
+  },
 ];
