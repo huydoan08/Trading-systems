@@ -44,16 +44,6 @@ export const CARD_DATA: CardData[] = [
     modalType: "rsi"
   },
   {
-    title: "Bộ các tiêu chí vào lệnh khung H4.",
-    imageSrc: "/entry.png",
-    modalType: "entry-h4"
-  },
-  {
-    title: "Cách quản lý lệnh.",
-    imageSrc: "/personal-growth/growth-42.png",
-    modalType: "manage"
-  },
-  {
     title: "Bộ các tiêu chí vào lệnh khung 1D.",
     imageSrc: "/entry.png",
     modalType: "entry-1d"
